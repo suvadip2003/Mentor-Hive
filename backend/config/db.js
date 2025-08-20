@@ -1,6 +1,6 @@
 const mongoose=require('mongoose');
 const config=require(".");
-mongoose.set("strictQuery",true);
+mongoose.set("strictQuery",true); 
 
 
 mongoose.connect(config.DB_URL)
@@ -23,6 +23,7 @@ mongoose.connection.on("disconnected",()=>{
     
 })
 
+//to terminate the connection when the node process ends
 process.on("SIGINT",()=>{
     process.exit(0);
 })

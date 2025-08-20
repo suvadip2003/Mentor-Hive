@@ -10,5 +10,5 @@ const createServiceSchema = Joi.object({
 });
 
 module.exports = {
-  updateUserProfileValidation,
+  createServiceSchema,
 };

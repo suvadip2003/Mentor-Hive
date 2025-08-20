@@ -50,7 +50,7 @@ const Home = () => {
                         <div className="flex flex-col max-w-screen-xl overflow-hidden bg-white border border-gray-200 rounded-lg shadow-md lg:flex-row sm:mx-auto">
                             <div className="relative lg:w-1/2">
                                 <img
-                                    src={mentor}  // Update with your own image
+                                    src={mentor}  // Update with your own image 
                                     alt="ElevateHub Mentoring"
                                     className="object-cover w-full lg:absolute h-80 lg:h-full"
                                 />

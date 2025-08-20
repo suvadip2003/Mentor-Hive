@@ -4,6 +4,10 @@ const asyncHandler = require("../../helper/asyncHandler");
 const validate = require("../../middleware/validate");
 const authMiddleware = require("../../middleware/auth")
 const router = express.Router();
+const {createServiceSchema} = require("../../validations/service.validation");
+
+
+
 router.post("/", validate(createServiceSchema), authMiddleware.protect, 
                             authMiddleware.restricTo("mentor"),
                             asyncHandler(serviceController.createService))
@@ -21,5 +25,5 @@ router.get("/:serviceId", authMiddleware.protect,
                                 asyncHandler(serviceController.getServiceById));
 
 
-module.export=router;
+module.exports=router;
     

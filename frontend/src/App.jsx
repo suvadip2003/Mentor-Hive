@@ -29,7 +29,7 @@ function App() {
     <BrowserRouter>
     <Routes>
       {routes.map((route)=>(
-        <Route key={route.path} path={route.path} element={<RouteElement route={route}/>}/>
+        <Route key={route.path} path={route.path} element={<RouteElement route={route}/>}/>// Using RouteElement to handle protected routes
       ))}
     </Routes>
     </BrowserRouter>
